@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Arfat Basharat Rather
 
-<!--
-**johncena819743-del/johncena819743-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Content creator building open-source tools for creators. I run a network of Facebook Pages and a YouTube channel, publishing 45+ posts a day with AI-assisted systems — and I build the tools I wish existed.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [ReelReady](https://github.com/johncena819743-del/reelready) — check your vertical video before you upload it, and fix it in one command. Catches wrong aspect ratio, missing/quiet audio, black first frames and caption issues for Reels, Shorts and TikTok.
+
+## What I work with
+
+Python · FFmpeg · AI content systems · Facebook Pages · YouTube Shorts · X
+
+## Connect
+
+- X: [@GFinanceWire](https://x.com/GFinanceWire)
